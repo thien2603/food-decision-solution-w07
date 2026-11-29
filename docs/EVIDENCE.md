@@ -5,7 +5,17 @@ This file is updated after the Git exercises so the exact commit hashes remain a
 ## Repository snapshot
 
 ```text
-Pending final verification.
+Repository: https://github.com/thien2603/food-decision-solution-w07
+Main release commit: 4655d19 - Merge pull request #8 from nghiep2405/codex/w07-git-project
+Feature branches include:
+- codex/w07-git-project
+- feature/update-title-a
+- feature/update-title-b
+- fix/revert-navigation
+- feature/update-project-links
+- feature/pages-deployment-config
+- feature/update-project-report
+- feature/finalize-release-evidence
 ```
 
 ## Merge conflict
@@ -56,6 +66,9 @@ Both commits remain in the history.
 ## Release
 
 ```text
-Pending tag and deployment verification.
+Release tag: v1.0.0
+Tagged commit: 4655d19a924b1bc3f9998588073129134725a372
+GitHub Pages workflow: .github/workflows/deploy-pages.yml
+Published URL: https://thien2603.github.io/food-decision-solution-w07/
 ```
 
