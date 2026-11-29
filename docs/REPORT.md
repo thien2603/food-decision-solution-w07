@@ -78,10 +78,11 @@ git branch --all
 **Evidence:**
 
 - Workflow: `.github/workflows/deploy-pages.yml`
+- Successful deployment run: <https://github.com/thien2603/food-decision-solution-w07/actions/runs/46284943545>
 - Release tag: <https://github.com/thien2603/food-decision-solution-w07/tree/v1.0.0>
 - Published website: <https://thien2603.github.io/food-decision-solution-w07/>
 
-**Result:** The project is prepared as a reproducible static release.
+**Result:** The deployment completed successfully and the published website was verified with an HTTP 200 response.
 
 ### Task 7 - Markdown report
 
@@ -103,6 +104,7 @@ git branch --all
 - [x] README, `.gitignore`, changelog and Markdown report are present.
 - [x] Conflict and revert workflows are documented.
 - [x] GitHub Pages deployment workflow is present.
+- [x] Published GitHub Pages URL is live and verified.
 
 ## 5. Conclusion
 
