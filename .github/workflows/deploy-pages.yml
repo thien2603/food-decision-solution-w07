@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - SCRUM-15-ui-02-build-search-area-map-and-restaurant-discovery-ui
   workflow_dispatch:
 
 permissions:
@@ -24,10 +23,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
