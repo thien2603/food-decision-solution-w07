@@ -41,9 +41,9 @@ This submission uses one GitHub account to simulate the required roles because a
 
 The static website is deployed with GitHub Pages from the `site/` directory by the workflow in `.github/workflows/deploy-pages.yml`.
 
-Expected URL: <https://nghiep2405.github.io/food-decision-solution/>
+Published URL: <https://thien2603.github.io/food-decision-solution-w07/>
 
 ## Repository
 
-<https://github.com/nghiep2405/food-decision-solution>
+<https://github.com/thien2603/food-decision-solution-w07>
 
