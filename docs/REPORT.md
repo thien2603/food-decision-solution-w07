@@ -53,7 +53,13 @@ git branch --all
 
 **Evidence:** <https://github.com/thien2603/food-decision-solution-w07/pulls?q=is%3Apr>
 
-**Result:** Changes can be inspected as diffs before integration. Because only one account was available, independent approval cannot be represented truthfully.
+Self-review records created with the available account:
+
+- [PR #1 review](https://github.com/thien2603/food-decision-solution-w07/pull/1#pullrequestreview-6103802777)
+- [PR #2 review](https://github.com/thien2603/food-decision-solution-w07/pull/2#pullrequestreview-6103802882)
+- [PR #3 review](https://github.com/thien2603/food-decision-solution-w07/pull/3#pullrequestreview-6103802920)
+
+**Result:** The repository contains at least four merged Pull Requests and three `COMMENTED` review records. Because only one account was available, these records are self-reviews and are not presented as independent team approval.
 
 ### Task 4 - Merge conflict
 
