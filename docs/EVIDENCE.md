@@ -63,6 +63,16 @@ Both commits remain in the history.
 - `docs/images/home-desktop.png` - desktop home page.
 - `docs/images/budget-responsive.png` - responsive budget calculator.
 
+## Pull Request reviews
+
+The available account submitted three meaningful `COMMENTED` review records:
+
+- PR #1: <https://github.com/thien2603/food-decision-solution-w07/pull/1#pullrequestreview-6103802777>
+- PR #2: <https://github.com/thien2603/food-decision-solution-w07/pull/2#pullrequestreview-6103802882>
+- PR #3: <https://github.com/thien2603/food-decision-solution-w07/pull/3#pullrequestreview-6103802920>
+
+These are documented as same-account self-reviews, not independent team approvals.
+
 ## Release
 
 ```text
