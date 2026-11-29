@@ -4,8 +4,8 @@
 
 Saigon Food Decision is a static five-page website that helps users discover restaurants, select dishes, and estimate a shared meal budget. The website is implemented with HTML, CSS, and vanilla JavaScript, with no backend or database requirement.
 
-- Repository: <https://github.com/nghiep2405/food-decision-solution>
-- GitHub Pages: <https://nghiep2405.github.io/food-decision-solution/>
+- Repository: <https://github.com/thien2603/food-decision-solution-w07>
+- GitHub Pages: <https://thien2603.github.io/food-decision-solution-w07/>
 - Release: `v1.0.0`
 
 ### Submission note
@@ -16,7 +16,7 @@ The assignment workflow was completed using one GitHub account because additiona
 
 | Account | Assigned tasks | Contributions | Evidence |
 |---|---|---|---|
-| `nghiep2405` | Tasks 1-7 | Website, branches, commits, conflict exercise, revert exercise, documentation, release and deployment | Repository history, Pull Requests, tag and Pages workflow |
+| `thien2603` | Tasks 1-7 | Website, branches, commits, conflict exercise, revert exercise, documentation, release and deployment | Repository history, Pull Requests, tag and Pages workflow |
 
 ## 3. Implementation and Evidence
 
@@ -51,7 +51,7 @@ git branch --all
 
 **Work completed:** Pull Requests are used to integrate feature work. The repository already contains merged Pull Requests, and the final submission adds focused release-related Pull Requests where remote access permits.
 
-**Evidence:** <https://github.com/nghiep2405/food-decision-solution/pulls?q=is%3Apr>
+**Evidence:** <https://github.com/thien2603/food-decision-solution-w07/pulls?q=is%3Apr>
 
 **Result:** Changes can be inspected as diffs before integration. Because only one account was available, independent approval cannot be represented truthfully.
 
@@ -78,8 +78,8 @@ git branch --all
 **Evidence:**
 
 - Workflow: `.github/workflows/deploy-pages.yml`
-- Release tag: <https://github.com/nghiep2405/food-decision-solution/releases/tag/v1.0.0>
-- Published website: <https://nghiep2405.github.io/food-decision-solution/>
+- Release tag: <https://github.com/thien2603/food-decision-solution-w07/tree/v1.0.0>
+- Published website: <https://thien2603.github.io/food-decision-solution-w07/>
 
 **Result:** The project is prepared as a reproducible static release.
 
